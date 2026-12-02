@@ -66,7 +66,7 @@
     </listitem>
   </itemizedlist>
   <para>
-    Articles are built by bundling these topics into assembly files. An assembly file is an organizational
+    Articles are built by bundling these topics into assembly files. An assembly file is an organizational layer
     that structures the topics into a coherent and meaningful document. For
     more information about the structure of an article, see
     <xref linkend="outline-modular-article"/>.
