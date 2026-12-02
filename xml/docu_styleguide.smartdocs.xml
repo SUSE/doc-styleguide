@@ -119,10 +119,8 @@
     <example xml:id="ex-modular-abstract-prerequisites">
       <title>Example of an abstract with prerequisites</title>
       <para>
-        SSH keys serve as an authentication method that allows access to an encrypted connection
-        between systems. A key pair consists of a private key on the local machine and a public
-        key on the remote server. Use SSH keys to automate logins without passwords and to enhance
-        security against brute-force attacks.
+        SSH keys are cryptographic credentials used to authenticate a user's identity and gain access to a remote system over an encrypted SSH connection.
+        A key pair consists of a private key and a public key on the same machine.
       </para>
       <para>
         <emphasis role="bold">Prerequisites</emphasis>
@@ -145,7 +143,7 @@
   <section xml:id="sec-taglist-smartdocs">
     <title>Using ITS tags with assemblies</title>
     <para>
-      Assembly files use ITS tags and attributes that flag whether the content of the tag is
+      Assembly files use ITS tags and attributes that flag whether the content of the tag is allowed to be 
       translated. In the following example, the ITS attribute indicates that the content
       of the tag is not translated:
     </para>
@@ -468,7 +466,7 @@ ultrashort description for social media, max. 55 chars&lt;/meta>
       data as metadata and as a signal of content freshness.
     </para>
     <para>
-      Update the revision history regularly. Mention the most important changes when
+      Update the revision history regularly. Insert the most important changes at the top of the list when
       you amend or rework the document. The <quote>Revision History</quote>
       link appears before the abstract and opens a separate page. Keep in
       mind the following rules:
