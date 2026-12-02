@@ -31,7 +31,7 @@
     </para>
     <para>
         Articles are the standard form. An article is an assembly of topics that serves one distinct
-        purpose. Books are comprehensive guides that consist of chapters and, in larger books, parts.
+        purpose. Books are comprehensive guides that consist of chapters and, in larger books, parts that group related chapters.
         Maintain existing books in the structure
         that is described in <xref linkend="outline-books"/>. Write new content as articles.
     </para>
