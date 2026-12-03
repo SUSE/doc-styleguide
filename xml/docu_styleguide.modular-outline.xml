@@ -45,10 +45,15 @@
       <sect2 xml:id="outline-modular-principles">
             <title>What is modular documentation?</title>
             <para>
-                The goal of modular documentation is to produce sets of adaptable, solution-based, easy-to-find 
-                and reusable documents. Rather than covering a complete technology or a set of problems, each 
-                article serves one distinct purpose and stands for itself. It includes the requirements, context, 
-                instructions, troubleshooting and frequently asked questions that readers need for that purpose.
+                The goal of modular documentation is to produce adaptable, solution-based, easy-to-find and
+                reusable documents. Human readers, search engines and AI assistants land directly on individual
+                pages rather than reading sequentially from the beginning of a book. Therefore, documentation follows
+                the <quote>Every page is page one</quote> principle: for each block of content that forms an HTML
+                page, provide all context that is required. Do not assume the reader or the AI knows more than
+                what is visible on that page.
+                Rather than covering a complete technology or an isolated product feature, each
+                page serves one distinct purpose and includes the requirements, context, instructions,
+                troubleshooting and navigation that readers need for that specific purpose.
             </para>
             <para>
                 Apply the following principles when you write topics:
@@ -62,8 +67,9 @@
                 </listitem>
                 <listitem>
                     <para>
-                        Write each topic so that it stands alone. Include the context that readers need in the
-                        topic itself.
+                        Write each topic so that it stands alone. Establish the context in the lead paragraph
+                        (acting as an answer nugget for humans and AI) and state all requirements or prerequisites
+                        explicitly.
                     </para>
                 </listitem>
                 <listitem>
