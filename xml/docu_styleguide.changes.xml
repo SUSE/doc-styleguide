@@ -12,6 +12,31 @@
     This section lists the changes between versions of this Style Guide.
     </para>-->
   <!-- Add new versions to the beginning of the list. -->
+  <revision xml:id="sec-change-2026-12"><date>2026-12-15</date>
+    <revdescription>
+      <itemizedlist>
+        <listitem>
+          <para>
+            Replaced the “Outline of a manual” chapter with a new chapter “Outline of a document”
+            for two documentation formats, DocBook and AsciiDoc, to explain  
+            modular documents and “legacy” books.
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            Renamed the “Smart Docs” chapter to “Modular documentation” and revised
+            its content accordingly.
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            Updated the “Colons” section in the “Language” chapter with a 
+            rule against using colons in titles and headings.  
+          </para>
+        </listitem>
+      </itemizedlist>
+    </revdescription>
+  </revision>
   <revision xml:id="sec-change-2026-08"><date>2026-08-14</date>
     <revdescription>
       <itemizedlist>
